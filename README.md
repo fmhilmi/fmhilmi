@@ -71,16 +71,3 @@ Website focused on cultural heritage and digital experiences.
 [View Project](https://dermayon-heritage.vercel.app/)
 
 ---
-
-### GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" height="160" />
-</p>
-
----
-
-<p align="center">
-  <sub>Always learning. Always building.</sub>
-</p>
